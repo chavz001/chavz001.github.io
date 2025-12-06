@@ -1,0 +1,25 @@
+<HTML>
+ <HEAD>
+ <TITLE>IMAGENES</TITLE>
+ <! AUTOR: FREDY WILSON>
+ </HEAD>
+ <BODY BGCOLOR="PLATA">
+<H1>JUECES</H1>
+ <HR WIDTH=90% SIZE=10% COLOR="BLUE">
+<CENTER><FONT SIZE=4
+COLOR="BLACK">JOSUE</FONT></CENTER><BR>
+ <CENTER><IMG SRC="JOSUE.jpeg" BORDER=4
+WIDTH=10% HEIGHT=15% ALIGN=TOP><B>JOSUE</B><BR><BR></CENTER>
+<P>Libro de Jueces
+Autor: El Libro de Jueces no especifica el nombre de su autor. La tradición es que el profeta Samuel fue el autor de Jueces. La evidencia interna indica que el autor de Jueces vivió poco después del período de los Jueces. Samuel se ajusta a estas características.
+Fecha de su Escritura: El Libro de Jueces probablemente fue escrito entre el 1045 y el 1000 a.C.
+Propósito de la Escritura: El Libro de Jueces puede ser dividido en dos secciones: 1) Capítulos 1-16, donde se relatan las guerras de liberación comenzando con la derrota de los cananeos a manos de los israelitas y terminando con la derrota de los filisteos y la muerte de Sansón; 2) Capítulos 17-21 conocidos como un apéndice y sin relación con los capítulos previos. Estos capítulos son indicados como un tiempo “cuando no había rey en Israel (Jueces 17:6; 18:1; 19:1; 21:25).” Originalmente, el libro de Rut formaba parte del Libro de Jueces, pero en el 450 d.C. fue separado para convertirse en un libro independiente.
+Breve Resumen: El Libro de Jueces es una trágica narración de cómo Yahvé [Dios] fue subestimado por Sus hijos año tras año, siglo tras siglo. Jueces es un triste contraste con el libro de Josué, que narra las bendiciones que Dios otorgó a los israelitas por su obediencia a Dios al conquistar la tierra. En Jueces, ellos fueron desobedientes e idólatras, lo que los condujo a sus muchas derrotas. Sin embargo, Dios nunca dejó de abrir Sus brazos en amor a Su pueblo, cada vez que se arrepentían de sus malvados caminos e invocaban Su nombre. (Jueces 2:18). A través de 15 jueces de Israel, Dios honró Su promesa a Abraham de proteger y bendecir a sus descendientes (Génesis 12:2-3).
+Después de la muerte de Josué y sus contemporáneos, los israelitas se volvieron a servir a Baal y Astarót. Dios permitía que los israelitas sufrieran las consecuencias de su adoración a dioses falsos. Era entonces cuando el pueblo de Dios imploraba a Yahvé por Su ayuda. Dios envió jueces a Sus hijos, para que los guiaran en una vida recta. Pero vez tras vez, ellos le daban la espalda a Dios y se volvían a sus vidas de maldad. Sin embargo, guardando Su parte del pacto con Abraham, Dios salvó a Su pueblo de sus opresores a lo largo de los 480 años del Libro de Jueces. 
+Probablemente el más notable fue el 12º juez, Sansón, quien llegó a dirigir a los israelitas después de 40 años de cautividad bajo el gobierno de los despiadados filisteos. Sansón condujo al pueblo de Dios a la victoria sobre los filisteos, donde él perdió su propia vida después de 20 años de ser juez sobre Israel.
+Referencias Proféticas: El anuncio a la madre de Sansón de que ella daría a luz a un hijo que guiaría a Israel, es una figura de la anunciación a María sobre el nacimiento del Mesías. Dios envió a Su Ángel a ambas mujeres y les dijo que ellas “concebirían y darían a luz a un hijo” (Jueces 13:3; Lucas 1:31) quien guiaría al pueblo de Dios.
+La compasiva liberación de Dios a Su pueblo, a pesar de su pecado y de haberlo rechazado, presenta una ilustración de Cristo en la cruz. Jesús murió para liberar a Su pueblo – a todo aquel que cree en Él – de sus pecados. Aunque la mayor parte de los que lo siguieron durante Su ministerio, eventualmente se alejarían y lo rechazarían, Él aún permaneció fiel a Su promesa y fue a la cruz a morir por nosotros.
+</P>
+</BODY>
+ </HTML>
+
